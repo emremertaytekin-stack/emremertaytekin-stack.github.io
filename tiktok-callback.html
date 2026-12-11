@@ -1,0 +1,9 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Connecting…</title>
+<style>body{font-family:system-ui,sans-serif;max-width:600px;margin:60px auto;padding:0 20px;line-height:1.6}</style></head>
+<body><p>Returning to ScrollsOfTime Paylasim on this computer…</p>
+<p id="y"></p>
+<script>
+var hedef = "http://localhost:8765/oauth/tiktok/" + window.location.search;
+document.getElementById("y").innerHTML = 'If nothing happens, make sure the panel is running and <a href="' + hedef.replace(/"/g, "%22") + '">click here</a>.';
+window.location.replace(hedef);
+</script></body></html>
